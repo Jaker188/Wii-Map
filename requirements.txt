@@ -1,0 +1,4 @@
+hidapi
+pystray
+Pillow
+ttkbootstrap
